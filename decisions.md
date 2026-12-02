@@ -3,4 +3,4 @@
 
 - APPROVE: Required checks passed.
 - VERIFY: The transaction needs manual review.
-- DECLINE: The transaction failed a required check.
+- DECLINE: Reject the transaction when it is confirmed to be fraudulent or violates security rules.
